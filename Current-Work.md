@@ -6,4 +6,4 @@ This has been deployed with three sample Slack commands currently working as lis
 
 This wiki will be updated as more work is done to reflect the current status of the project. The next command I will be working on is `/tm-changeset` which will use the OSMCha API to show suspicious changeset summary for HOT Projects on Tasking Manager. I will be implementing an automated process similar to the manual steps described in [this article](https://labs.mapbox.com/mapping/validating-osm/#finding-suspicious-map-edits-using-osmcha).
 
-To see this project in action, check out the Installation and Demo page in this wiki which has instructions on how to install the application locally or to join a workspace that already has a Slack App with the implemented Slack Commands.
+To see this project in action, check out the **Setup and Demo** page in this wiki which has instructions on how to install the application locally or to join a workspace that already has a Slack App with the implemented Slack Commands.
