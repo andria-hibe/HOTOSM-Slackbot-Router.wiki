@@ -12,3 +12,11 @@ This internship project aims to add functionality to the Humanitarian Open Sourc
 * Setup and Demo - contains instructions on how to install the project locally as well as a link to join a Slack Workspace with the Slack App installed already for demo purposes
 * Slack Commands and Ideas - handy list of the commands already implemented and my ideas for more Slack commands.
 * Technology Stack - list of the tech stack and APIs used for this project
+
+---
+### Resources:
+- [Serverless (AWS Provider) Docs](https://serverless.com/framework/docs/providers/aws/)
+- [Slack API Docs](https://api.slack.com/#read_the_docs)
+- [GitHub API Docs](https://developer.github.com/v3/)
+- [Tasking Manager API Docs](https://tasks.hotosm.org/api-docs)
+- [OSMCha API Docs](https://osmcha.org/api-docs/)
