@@ -6,7 +6,7 @@
 ## Ideas for commands to be implemented
 * `/tm-changeset` - returns suspicious changeset summary for HOT Projects on Tasking Manager
 * `/tm-issues (label/s)` - returns open issues in the Tasking Manager GitHub repo with the specified label/s
-* `/tm-user (username)` - returns stats on the specified user fromTasking Manager
+* `/tm-user (username)` - returns stats on the specified user from Tasking Manager
 * `/tm-user-project (project ID) (username)` - return stats on the specified user in relation to a specific project on Tasking Manager
 * `/tm-top-contributors (project ID)` - returns list of top contributors in the specified project on Tasking Manager
 * `/tm-current-top-contributor` - returns the user who contributed the most on Tasking Manager during a specific time frame to celebrate their efforts
